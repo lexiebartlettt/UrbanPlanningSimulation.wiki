@@ -5,7 +5,7 @@
  * Implement testing metrics
 * Change background textures from green to something like grass or equally aesthetically pleasing **Ben**
 * Preview box so you know what type of building you're placing **Justin**
-* Fix errors that happen in different modes (no moving items in free roam)**Nic**
+* Fix errors that happen in different modes (no moving items in free roam) **Nic**
 * No collision or overlapping houses 
 * TagVisualizer for houses and maybe another one to set into road mode (?) **Jared**
 * Quicker placement when holding on the surface (?)
